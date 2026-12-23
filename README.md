@@ -5,7 +5,7 @@ Open data for every strain in [GrowMate](https://www.growmate.gg/), the free wee
 * **140+ strains**: 126 in the two breeding trees (Indica and Sativa), plus player-made Mythics and season strains, added automatically as players create them
 * Rarity from Common to Mythic
 * Full breeding recipes: every hybrid lists its two parents
-* Grow time, yield, XP, sell value, effects and flavors
+* Grow time, yield, XP, sell value, effects and flavors (each strain has its own: indicas finish faster with smaller harvests, sativas take longer and yield more)
 
 ## Files
 
@@ -43,7 +43,7 @@ console.log(mythics.map((s) => `${s.parent_a} x ${s.parent_b} = ${s.name}`));
 | `type` | string | `indica`, `sativa` or `hybrid` |
 | `parent_a`, `parent_b` | string or null | Breeding parents, null for seed strains |
 | `grow_hours` | number | Hours from planting to harvest |
-| `yield_g` | number | Grams per harvest |
+| `yield_g` | number | Base grams per harvest. Each harvest rolls 85% to 105% of this, about 1 in 25 is a bumper crop at +50%, and a plant kept above 25% water gets +8% |
 | `xp` | number | XP earned per harvest |
 | `coins` | number | Base sell value in game coins |
 | `effects`, `flavor` | string[] | Listed effects and flavors |
