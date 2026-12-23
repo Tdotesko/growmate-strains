@@ -22,7 +22,7 @@ The JSON file is an object with `source`, `license`, `attribution`, `count` and 
 | `parent_a` | string or null | First breeding parent, null for seed strains |
 | `parent_b` | string or null | Second breeding parent, null for seed strains |
 | `grow_hours` | number | Hours from planting to harvest |
-| `yield_g` | number | Grams harvested per plant |
+| `yield_g` | number | Base grams per harvest. Each harvest rolls 85% to 105% of this, about 1 in 25 is a bumper crop at +50%, and a plant kept above 25% water gets +8% |
 | `xp` | number | XP earned per harvest |
 | `coins` | number | Base sell value in game coins |
 | `effects` | string[] | Listed effects |

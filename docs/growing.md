@@ -9,6 +9,12 @@ Plants grow in real time. Every strain has its own grow time, yield and rewards,
 * Both meters drain steadily. You get a warning at 25%, and the plant dies at 0%.
 * **Auto Waterer** and **Auto Feeder** stop the drain for 48 hours.
 
+## Grow time and yield
+
+Within each rarity, indicas finish faster with a smaller harvest and sativas take longer but yield more. Commons take about 20 to 29 hours, mythics 70 to 92.
+
+Every harvest also rolls. Most land between 85% and 105% of the strain's yield, and about 1 in 25 is a **bumper crop** at +50%. A plant whose water never dropped below 25% gets an extra **+8%**, so keeping plants watered pays off.
+
 ## Boosters
 
 Boosters change how a plant develops and stack with each other. For example, Flower Power shortens grow time and Worm Dirt raises yield. See the [equipment guide](https://www.growmate.gg/guides/equipment) for the full list.
